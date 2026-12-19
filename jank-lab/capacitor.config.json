@@ -1,0 +1,6 @@
+{
+  "appId": "dev.example.janktest.capacitor",
+  "appName": "Jank Test: Capacitor",
+  "webDir": "www",
+  "backgroundColor": "#ffffff"
+}

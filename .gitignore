@@ -1,0 +1,11 @@
+﻿node_modules/
+.git.bak/
+*.log
+.playwright-mcp/
+.expo/
+build/
+.gradle/
+.idea/
+local.properties
+.env
+.kotlin/
