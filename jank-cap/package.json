@@ -1,5 +1,5 @@
 {
-  "name": "jank-lab",
+  "name": "jank-cap",
   "version": "1.0.0",
   "private": true,
   "description": "Capacitor WebView stress-test demo (scroll / variable height / media memory / chat prepend / swipe & reorder)",
